@@ -1,0 +1,1 @@
+{"description":"Deterministic program that picks the single emoji that best stands in for the trip of your dreams.","license":"MIT","name":"one-emoji-one-dream-vacation","private":true,"scripts":{"start":"node main.ts","verify":"./verify.sh"},"type":"module","version":"1.0.0"}
